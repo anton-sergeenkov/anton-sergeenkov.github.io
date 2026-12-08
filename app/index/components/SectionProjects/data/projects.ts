@@ -3,7 +3,6 @@ import type { IUiLayoutCardsItems } from "sawyer-ui"
 import coverLetscode from "./img/letscode.svg"
 import coverBerserker from "./img/berserker.svg"
 import coverHabr from "./img/habr.svg"
-import coverPanda from "./img/panda.svg"
 import coverHike from "./img/hike.svg"
 import coverJedicoffee from "./img/jedicoffee.svg"
 import coverUikit from "./img/ui-kit.svg"
@@ -80,16 +79,6 @@ export const LIST_PROJECTS: IUiLayoutCardsItems[] = [
         name: "Instagram",
         link: "https://www.instagram.com/jedi.coffee/",
       },
-    ],
-  },
-  {
-    title: 'Web Studio "Panda"',
-    link: "https://workshop-panda.github.io/",
-    img: coverPanda,
-    description: "Website development web studio and Freelance projects",
-    links: [
-      { name: "Website", link: "https://workshop-panda.github.io/" },
-      { name: "VKontakte Community", link: "https://vk.com/workshop_panda" },
     ],
   },
 ]
