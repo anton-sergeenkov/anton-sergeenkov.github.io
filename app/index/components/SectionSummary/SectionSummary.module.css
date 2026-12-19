@@ -10,6 +10,10 @@
   border-left: 1px solid var(--color-gray-35);
 }
 
+.item {
+  font-weight: 300;
+}
+
 .title {
   color: var(--color-blue-darker);
 }

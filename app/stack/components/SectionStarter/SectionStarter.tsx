@@ -16,7 +16,7 @@ import styles from "./SectionStarter.module.css"
 const SectionStarter: React.FC = () => {
   return (
     <UiLayoutSection className={styles.wrapper}>
-      <UiHeaderSection>Technologies Stack</UiHeaderSection>
+      <UiHeaderSection isUppercase>Technologies Stack</UiHeaderSection>
 
       <div className={styles.containerItems}>
         {LIST_TECHNOLOGIES_STACK.map((elementStack, elementIndex) => (

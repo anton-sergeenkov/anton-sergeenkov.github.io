@@ -9,7 +9,7 @@ const SectionProjects: React.FC = () => {
   return (
     <UiLayoutSection className={styles.wrapper}>
       <div className={cn(styles.container)} id="projects">
-        <UiHeaderSection theme="dark-filled">Projects</UiHeaderSection>
+        <UiHeaderSection isUppercase>Projects</UiHeaderSection>
         <UiLayoutCards
           items={LIST_PROJECTS}
           themeLink="dark-underlined"

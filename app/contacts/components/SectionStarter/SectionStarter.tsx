@@ -1,7 +1,5 @@
 "use client"
 
-import cn from "classnames"
-
 import {
   UiLink,
   UiLayoutSection,
@@ -10,14 +8,13 @@ import {
 } from "sawyer-ui"
 
 import { LIST_CONTACTS } from "@/data/contacts"
-import { robotoLight } from "sawyer-ui/fonts"
 
 import styles from "./SectionStarter.module.css"
 
 const SectionStarter: React.FC = () => {
   return (
     <UiLayoutSection className={styles.wrapper}>
-      <UiHeaderSection>Contacts</UiHeaderSection>
+      <UiHeaderSection isUppercase>Contacts</UiHeaderSection>
 
       <UiLayoutPaper withShadow className={styles.container}>
         <ul className={styles.list}>
@@ -28,12 +25,7 @@ const SectionStarter: React.FC = () => {
               <ul className={styles.list}>
                 {elementCategory.items.map((itemContact, indexContact) => (
                   <li key={indexContact} className={styles.listItem}>
-                    <div
-                      className={cn(
-                        robotoLight.className,
-                        styles.listItemContainer,
-                      )}
-                    >
+                    <div className={styles.listItemContainer}>
                       <span>{itemContact.title}:</span>
 
                       <UiLink href={itemContact.url} theme="blue-underlined">

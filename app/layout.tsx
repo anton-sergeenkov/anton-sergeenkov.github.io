@@ -1,5 +1,5 @@
 import { UiProvider } from "sawyer-ui"
-import { robotoRegular } from "sawyer-ui/fonts"
+import { roboto } from "sawyer-ui/fonts"
 import "sawyer-ui/styles.css"
 import "./styles.css"
 
@@ -12,7 +12,7 @@ const RootLayout: React.FC<IRootLayout> = (props) => {
   const { children } = props
 
   return (
-    <html lang="en" className={robotoRegular.className}>
+    <html lang="en" className={roboto.className}>
       <body>
         {/* Провайдер Mantine с темой sawyer-ui: без него компоненты пакета не работают */}
         <UiProvider>{children}</UiProvider>

@@ -47,7 +47,7 @@ const SectionStarter: React.FC = () => {
 
   return (
     <UiLayoutSection className={styles.wrapper}>
-      <UiHeaderSection>QR Codes</UiHeaderSection>
+      <UiHeaderSection isUppercase>QR Codes</UiHeaderSection>
 
       <div className={styles.listContainer}>
         {LIST_QR.map((element, index) => (
