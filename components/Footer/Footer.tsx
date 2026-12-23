@@ -1,9 +1,8 @@
-import { TelegramLogo } from "@phosphor-icons/react/ssr"
-import { UiLayoutSection, UiLinkButton, UiProfile } from "sawyer-ui"
+import { UiLayoutSection, UiProfile, UiSocialLinks } from "sawyer-ui"
 
 // То же фото, что на первом экране главной: браузер берёт его из кеша
 import avatar from "@/app/index/components/SectionStarter/img/avatar.png"
-import { LIST_CONTACTS } from "@/data/contacts"
+import { LIST_SOCIALS } from "@/data/socials"
 
 import styles from "./Footer.module.css"
 
@@ -21,15 +20,7 @@ const Footer: React.FC = () => {
           subtitle="React & Vue Frontend Developer"
         />
 
-        <UiLinkButton
-          className={styles.telegram}
-          href={LIST_CONTACTS.telegram.url}
-          size="sm"
-          theme="dark"
-          icon={<TelegramLogo weight="fill" />}
-        >
-          Message on Telegram
-        </UiLinkButton>
+        <UiSocialLinks list={LIST_SOCIALS} />
       </div>
     </UiLayoutSection>
   )

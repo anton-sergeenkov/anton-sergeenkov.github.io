@@ -11,10 +11,10 @@ import {
 } from "sawyer-ui"
 
 import { LIST_CONTACTS } from "@/data/contacts"
+import { LIST_SOCIALS } from "@/data/socials"
 import { ROUTES_CV } from "@/routes/routes"
 
 import avatar from "./img/avatar.png"
-import { LIST_LINKS } from "./data/links"
 import { LEAD, LIST_STATS, ROLE, STACK_SHORT } from "./data/hero"
 
 import ui from "../../styles/ui.module.css"
@@ -57,7 +57,7 @@ const SectionStarter: React.FC = () => {
               />
             </div>
 
-            <UiSocialLinks list={LIST_LINKS} />
+            <UiSocialLinks list={LIST_SOCIALS} />
           </div>
 
           <UiAvatar
