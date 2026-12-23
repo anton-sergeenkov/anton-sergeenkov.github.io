@@ -22,7 +22,8 @@ CONTENT
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 32px;
+  /* NOTE: Расстояние между блоками */
+  gap: 42px;
   /* Ширина колонки — основа для cqi в размерах имени и должности */
   container-type: inline-size;
 }
