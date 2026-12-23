@@ -11,10 +11,11 @@ import {
 } from "sawyer-ui"
 
 import { LIST_CONTACTS } from "@/data/contacts"
+import { ROUTES_CV } from "@/routes/routes"
 
 import avatar from "./img/avatar.png"
 import { LIST_LINKS } from "./data/links"
-import { LEAD, LIST_CV, LIST_STATS, ROLE, STACK_SHORT } from "./data/hero"
+import { LEAD, LIST_STATS, ROLE, STACK_SHORT } from "./data/hero"
 
 import ui from "../../styles/ui.module.css"
 import styles from "./SectionStarter.module.css"
@@ -22,7 +23,7 @@ import styles from "./SectionStarter.module.css"
 const SectionStarter: React.FC = () => {
   return (
     <section className={styles.wrapper}>
-      <UiLayoutSection isSpacingY={false}>
+      <UiLayoutSection background="blue-white" isSpacingY={false}>
         <div className={styles.grid}>
           <div className={styles.content}>
             <UiBadge>React · Vue · Svelte</UiBadge>
@@ -52,7 +53,7 @@ const SectionStarter: React.FC = () => {
                 variant="outline"
                 theme="dark"
                 icon={<DownloadSimple />}
-                list={LIST_CV}
+                list={ROUTES_CV}
               />
             </div>
 

@@ -1,4 +1,4 @@
-import type { IMenuItem } from "sawyer-ui"
+import type { IMenuItem, IUiMenuDropdownItem } from "sawyer-ui"
 
 import { LIST_CONTACTS } from "@/data/contacts"
 
@@ -19,13 +19,16 @@ export const ROUTES: IMenuItem[] = [
   },
 ]
 
-export const ROUTES_CV: IMenuItem[] = [
+// CV — меню в шапке и на первом экране главной, со значком типа файла
+export const ROUTES_CV: IUiMenuDropdownItem[] = [
   {
     title: "English version",
     path: LIST_CONTACTS.cv_en.url,
+    icon: "pdf",
   },
   {
     title: "Russian version",
     path: LIST_CONTACTS.cv_ru.url,
+    icon: "pdf",
   },
 ]

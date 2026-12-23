@@ -3,7 +3,6 @@
   /* Занимает всё место между шапкой и футером: страница — flex-колонка (page.module.css) */
   flex-grow: 1;
   --spacing: 40px;
-  background-image: var(--bg-gradient-blue-violet);
 }
 
 .listContainer {

@@ -15,7 +15,7 @@ import styles from "./SectionStarter.module.css"
 
 const SectionStarter: React.FC = () => {
   return (
-    <UiLayoutSection className={styles.wrapper}>
+    <UiLayoutSection background="blue-white">
       <UiSectionTitle eyebrow="Stack" title="All technologies I work with" />
 
       <div className={styles.containerItems}>

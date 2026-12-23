@@ -1,6 +1,5 @@
-import type { IUiMenuDropdownItem, IUiStatsItem } from "sawyer-ui"
+import type { IUiStatsItem } from "sawyer-ui"
 
-import { ROUTES_CV } from "@/routes/routes"
 import { LIST_PROJECTS } from "../../SectionProjects/data/projects"
 
 export const ROLE = "Senior Frontend Developer"
@@ -10,12 +9,6 @@ export const LEAD =
 
 // Стек рядом с фото
 export const STACK_SHORT = "Let's Code!"
-
-// CV — те же ссылки, что в меню шапки, со значком типа файла
-export const LIST_CV: IUiMenuDropdownItem[] = ROUTES_CV.map((element) => ({
-  ...element,
-  icon: "pdf",
-}))
 
 // Цифры из Summary (Hard Skills) и число проектов
 export const LIST_STATS: IUiStatsItem[] = [

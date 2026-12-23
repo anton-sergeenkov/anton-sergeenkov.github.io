@@ -50,7 +50,7 @@ const SectionStarter: React.FC = () => {
   }
 
   return (
-    <UiLayoutSection className={styles.wrapper}>
+    <UiLayoutSection className={styles.wrapper} background="blue-white">
       <UiSectionTitle eyebrow="QR Codes" title="Scan to connect with me" />
 
       <div className={styles.listContainer}>

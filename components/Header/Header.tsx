@@ -3,7 +3,12 @@
 import cn from "classnames"
 import { ROUTES, ROUTES_CV } from "@/routes/routes"
 
-import { UiMenuItemGroup, UiMenuItemRoutes, UiLayoutHeader } from "sawyer-ui"
+import {
+  UiLayoutHeader,
+  UiMenuDropdown,
+  UiMenuItemGroup,
+  UiMenuItemRoutes,
+} from "sawyer-ui"
 
 import styles from "./Header.module.css"
 
@@ -15,12 +20,12 @@ const Header: React.FC = () => {
       <ul>
         {/* Links (Desktop + Mobile) */}
         <li>
-          <UiMenuItemGroup
-            type="links"
-            theme={THEME_MENU}
-            list={ROUTES_CV}
+          <UiMenuDropdown
+            className={styles.cv}
             title="CV"
-            isAccent
+            size="sm"
+            theme="blue"
+            list={ROUTES_CV}
           />
         </li>
 
