@@ -1,24 +1,30 @@
 import cn from "classnames"
+import { UiLayoutCards, UiLayoutSection, UiSectionTitle } from "sawyer-ui"
 
 import { LIST_PROJECTS } from "./data/projects"
-import { UiHeaderSection, UiLayoutCards, UiLayoutSection } from "sawyer-ui"
 
+import ui from "../../styles/ui.module.css"
 import styles from "./SectionProjects.module.css"
 
 const SectionProjects: React.FC = () => {
   return (
-    <UiLayoutSection className={styles.wrapper}>
-      <div className={cn(styles.container)} id="projects">
-        <UiHeaderSection isUppercase>Projects</UiHeaderSection>
+    <section className={cn(ui.section, ui.sectionSurface)} id="projects">
+      <UiLayoutSection isSpacingY={false}>
+        <UiSectionTitle
+          eyebrow="Projects"
+          title="Things I build and run"
+          description="Education, writing, open source and a few projects just for fun."
+        />
+
         <UiLayoutCards
           items={LIST_PROJECTS}
-          themeLink="dark-underlined"
+          themeLink="dark-arrow"
           classes={{
-            item: styles.itemLayoutCards,
+            item: styles.card,
           }}
         />
-      </div>
-    </UiLayoutSection>
+      </UiLayoutSection>
+    </section>
   )
 }
 

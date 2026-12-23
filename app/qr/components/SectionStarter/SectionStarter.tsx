@@ -4,7 +4,7 @@
 
 import { useState } from "react"
 
-import { UiModal, UiChips, UiLayoutSection, UiHeaderSection } from "sawyer-ui"
+import { UiModal, UiChips, UiLayoutSection, UiSectionTitle } from "sawyer-ui"
 
 import { LIST_QR } from "./data/qr"
 
@@ -22,7 +22,9 @@ const SectionStarter: React.FC = () => {
   const handleClose = () => setOpen(false)
 
   const modalContent = () => {
-    if (itemIndex === null) {
+    const item = itemIndex === null ? undefined : LIST_QR[itemIndex]
+
+    if (!item) {
       return <></>
     }
 
@@ -31,23 +33,25 @@ const SectionStarter: React.FC = () => {
         <div
           className={styles.modalLogo}
           style={{
-            backgroundImage: `url(${LIST_QR[itemIndex]?.img.src})`,
+            backgroundImage: `url(${item.img.src})`,
           }}
         />
-        <div className={styles.modalName}>
-          <UiChips
-            items={[LIST_QR[itemIndex]?.name]}
-            className={styles.typographyUsername}
-            theme="dark"
-          />
-        </div>
+        {item.name && (
+          <div className={styles.modalName}>
+            <UiChips
+              items={[item.name]}
+              className={styles.typographyUsername}
+              theme="dark"
+            />
+          </div>
+        )}
       </>
     )
   }
 
   return (
     <UiLayoutSection className={styles.wrapper}>
-      <UiHeaderSection isUppercase>QR Codes</UiHeaderSection>
+      <UiSectionTitle eyebrow="QR Codes" title="Scan to connect with me" />
 
       <div className={styles.listContainer}>
         {LIST_QR.map((element, index) => (

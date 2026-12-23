@@ -1,44 +1,24 @@
+/* Фон как у секции Projects на главной (там это --surface; футер общий
+   для всех страниц, поэтому цвет задан здесь) */
 .wrapper {
   /* background-color: var(--color-black-lighter); */
-  background-color: var(--color-gray-10);
+  background-color: #f6f8fc;
   border-top: 1px solid var(--color-gray-30);
 }
+
+/* Аватар, имя и подпись рисует UiProfile; справа — кнопка Telegram.
+   min-height вместо height: на узком экране кнопка уходит на вторую строку */
 .container {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
-  align-items: center;
-  height: var(--height-footer);
-  font-size: 14px;
-  text-align: center;
-}
-.items {
-  padding: 10px;
-  /* color: var(--color-gray-50); */
-  color: var(--color-gray-80);
+  gap: 16px 32px;
+  min-height: var(--height-footer);
+  padding: 12px 0;
 }
 
-.logoConteiner {
-  display: flex;
-  align-items: center;
-}
-.logo {
-  width: 45px;
-  height: 45px;
-  flex-shrink: 0;
-  margin-right: 15px;
-  border-radius: 50%;
-  box-shadow: var(--box-shadow);
-  background-image: url(./img/avatar.png);
-  background-position: center center;
-  background-size: cover;
-  background-repeat: no-repeat;
-}
-
-/***************************************************
-ADAPTIVE
-/***************************************************/
-@media screen and (max-width: 600px) {
-  .logo {
-    display: none;
-  }
+/* Кнопки sawyer-ui рисуются жирным — здесь обычное начертание */
+.telegram {
+  font-weight: 400;
 }

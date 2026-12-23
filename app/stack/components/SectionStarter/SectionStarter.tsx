@@ -7,7 +7,7 @@ import {
   UiChips,
   UiLayoutSection,
   UiLayoutPaper,
-  UiHeaderSection,
+  UiSectionTitle,
   UiTypography,
 } from "sawyer-ui"
 
@@ -16,7 +16,7 @@ import styles from "./SectionStarter.module.css"
 const SectionStarter: React.FC = () => {
   return (
     <UiLayoutSection className={styles.wrapper}>
-      <UiHeaderSection isUppercase>Technologies Stack</UiHeaderSection>
+      <UiSectionTitle eyebrow="Stack" title="All technologies I work with" />
 
       <div className={styles.containerItems}>
         {LIST_TECHNOLOGIES_STACK.map((elementStack, elementIndex) => (

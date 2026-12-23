@@ -5,25 +5,27 @@ import coverInstagram from "./img/instagram.svg"
 
 import type { IUiSocialLinksList } from "sawyer-ui"
 
+import { LIST_CONTACTS } from "@/data/contacts"
+
 export const LIST_LINKS: IUiSocialLinksList[] = [
   {
     img: coverLinkedin,
-    title: "Linkedin",
-    link: "https://www.linkedin.com/in/sergeenkov-anton",
+    title: LIST_CONTACTS.linkedin.title,
+    link: LIST_CONTACTS.linkedin.url,
   },
   {
     img: coverTelegram,
-    title: "Telegram",
-    link: "https://t.me/anton_sergeenkov",
+    title: LIST_CONTACTS.telegram.title,
+    link: LIST_CONTACTS.telegram.url,
   },
   {
     img: coverGithub,
-    title: "GitHub",
-    link: "https://github.com/anton-sergeenkov",
+    title: LIST_CONTACTS.github.title,
+    link: LIST_CONTACTS.github.url,
   },
   {
     img: coverInstagram,
-    title: "Instagram",
-    link: "https://www.instagram.com/anton.sergeenkov",
+    title: LIST_CONTACTS.instagram.title,
+    link: LIST_CONTACTS.instagram.url,
   },
 ]

@@ -38,7 +38,7 @@ export const LIST_TECHNOLOGIES_STACK: IListTechnologiesStack[] = [
     title: "Frontend",
     items: [
       ["TypeScript", "Flow"],
-      ["JavaScript", "ES5", "ES6+", "HTLM5 Canvas", "Web Components"],
+      ["JavaScript", "ES5", "ES6+", "HTML5 Canvas", "Web Components"],
       ["Axios"],
       ["ESLint", "Prettier", "Husky"],
       ["Vite", "Webpack", "Gulp", "NPM", "Yarn"],

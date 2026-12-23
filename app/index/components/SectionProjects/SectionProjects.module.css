@@ -1,8 +1,6 @@
-.wrapper {
-}
-.container {
-}
-
-.itemLayoutCards {
-  box-shadow: var(--box-shadow-bottom-blue);
+/* Рамка и лёгкая тень — как у остальных карточек главной.
+   Тень при наведении задаёт сама UiLayoutCards */
+.card {
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-card);
 }

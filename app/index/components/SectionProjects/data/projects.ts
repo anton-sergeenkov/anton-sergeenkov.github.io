@@ -8,6 +8,7 @@ import coverJedicoffee from "./img/jedicoffee.svg"
 import coverUikit from "./img/ui-kit.svg"
 
 export const LIST_PROJECTS: IUiLayoutCardsItems[] = [
+  // Developer
   {
     title: 'Educational project "Let\'s Code"',
     link: "https://letscode-dev.github.io/",
@@ -17,13 +18,6 @@ export const LIST_PROJECTS: IUiLayoutCardsItems[] = [
       { name: "Website", link: "https://letscode-dev.github.io/" },
       { name: "YouTube", link: "https://www.youtube.com/c/letscode-dev" },
     ],
-  },
-  {
-    title: 'Blog "Berserker"',
-    link: "https://dzen.ru/berserker",
-    img: coverBerserker,
-    description: "Blog about Scandinavian and Slavic mythology",
-    links: [{ name: "Yandex Dzen", link: "https://dzen.ru/berserker" }],
   },
   {
     title: "Habr Publications",
@@ -52,6 +46,15 @@ export const LIST_PROJECTS: IUiLayoutCardsItems[] = [
         link: "https://github.com/anton-sergeenkov/sawyer-ui/",
       },
     ],
+  },
+
+  // Fun
+  {
+    title: 'Blog "Berserker"',
+    link: "https://dzen.ru/berserker",
+    img: coverBerserker,
+    description: "Blog about Scandinavian and Slavic mythology",
+    links: [{ name: "Yandex Dzen", link: "https://dzen.ru/berserker" }],
   },
   {
     title: "Travel project \"Hike 'n' Ride\"",

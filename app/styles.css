@@ -1,1 +1,14 @@
-body {}
+body {
+}
+
+/*
+  Пункты выпадающих меню Mantine (UiMenuDropdown из sawyer-ui) — обычным
+  начертанием, как остальной текст сайта. Меню рендерится в портал (body),
+  поэтому стиль глобальный: статические классы Mantine. Два класса в селекторе —
+  чтобы перебить стили пакета независимо от порядка CSS (в dev этот файл
+  подключается раньше стилей sawyer-ui)
+*/
+.mantine-Menu-dropdown .mantine-Menu-item,
+.mantine-Menu-item .mantine-Menu-itemSection > * {
+  font-weight: 400;
+}

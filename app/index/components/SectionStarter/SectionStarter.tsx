@@ -1,38 +1,80 @@
-import cn from "classnames"
-
+import { Code, DownloadSimple, TelegramLogo } from "@phosphor-icons/react/ssr"
 import {
-  UiTextGradient,
+  UiAvatar,
+  UiBadge,
   UiLayoutSection,
-  UiLayoutPaper,
+  UiLinkButton,
+  UiMenuDropdown,
   UiSocialLinks,
+  UiStats,
+  UiTextGradient,
 } from "sawyer-ui"
 
-import SectionStack from "./components/SectionStack"
-import { LIST_LINKS } from "./data/links"
+import { LIST_CONTACTS } from "@/data/contacts"
 
+import avatar from "./img/avatar.png"
+import { LIST_LINKS } from "./data/links"
+import { LEAD, LIST_CV, LIST_STATS, ROLE, STACK_SHORT } from "./data/hero"
+
+import ui from "../../styles/ui.module.css"
 import styles from "./SectionStarter.module.css"
 
 const SectionStarter: React.FC = () => {
   return (
-    <UiLayoutSection className={styles.wrapper}>
-      <UiLayoutPaper className={cn(styles.container)}>
-        <div className={styles.logo}></div>
+    <section className={styles.wrapper}>
+      <UiLayoutSection isSpacingY={false}>
+        <div className={styles.grid}>
+          <div className={styles.content}>
+            <UiBadge>React · Vue · Svelte</UiBadge>
 
-        <div className={styles.content}>
-          <h1 className={cn(styles.textHeader, styles.h1)}>Anton Sergeenkov</h1>
+            <div className={styles.heading}>
+              <h1 className={styles.name}>Anton Sergeenkov</h1>
+              <UiTextGradient theme="blue-lightblue" className={styles.role}>
+                {ROLE}
+              </UiTextGradient>
+            </div>
 
-          <UiTextGradient theme="blue-lightblue">
-            <h2 className={cn(styles.textHeader, styles.h2)}>
-              Senior Frontend Developer
-            </h2>
-          </UiTextGradient>
+            <p className={styles.lead}>{LEAD}</p>
 
-          <SectionStack />
+            <div className={styles.actions}>
+              <UiLinkButton
+                className={ui.buttonRegular}
+                href={LIST_CONTACTS.telegram.url}
+                theme="dark"
+                icon={<TelegramLogo weight="fill" />}
+              >
+                Message on Telegram
+              </UiLinkButton>
 
-          <UiSocialLinks list={LIST_LINKS} />
+              <UiMenuDropdown
+                className={ui.buttonRegular}
+                title="Download CV"
+                variant="outline"
+                theme="dark"
+                icon={<DownloadSimple />}
+                list={LIST_CV}
+              />
+            </div>
+
+            <UiSocialLinks list={LIST_LINKS} />
+          </div>
+
+          <UiAvatar
+            className={styles.photo}
+            img={avatar}
+            alt="Anton Sergeenkov"
+            badge={STACK_SHORT}
+            badgeIcon={<Code />}
+          />
         </div>
-      </UiLayoutPaper>
-    </UiLayoutSection>
+      </UiLayoutSection>
+
+      <div className={styles.statsBand}>
+        <UiLayoutSection isSpacingY={false}>
+          <UiStats className={styles.stats} list={LIST_STATS} />
+        </UiLayoutSection>
+      </div>
+    </section>
   )
 }
 

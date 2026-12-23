@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
+    "ui:local": "npm i --no-save ../sawyer-ui",
+    "ui:npm": "npm i",
     "build": "next build --webpack",
     "start": "next start",
     "gh-pages": "gh-pages -d out",
@@ -15,6 +17,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
     "classnames": "^2.5.1",
     "dotenv": "^18.0.10",
     "next": "^16.4.6",

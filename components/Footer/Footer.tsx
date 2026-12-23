@@ -1,5 +1,9 @@
-import cn from "classnames"
-import { UiLayoutSection } from "sawyer-ui"
+import { TelegramLogo } from "@phosphor-icons/react/ssr"
+import { UiLayoutSection, UiLinkButton, UiProfile } from "sawyer-ui"
+
+// То же фото, что на первом экране главной: браузер берёт его из кеша
+import avatar from "@/app/index/components/SectionStarter/img/avatar.png"
+import { LIST_CONTACTS } from "@/data/contacts"
 
 import styles from "./Footer.module.css"
 
@@ -11,10 +15,21 @@ const Footer: React.FC = () => {
       isSpacingY={false}
     >
       <div className={styles.container}>
-        <span className={cn(styles.items, styles.logoConteiner)}>
-          <div className={styles.logo}></div>Anton Sergeenkov
-        </span>
-        <span className={styles.items}>React & Vue Frontend Developer</span>
+        <UiProfile
+          img={avatar}
+          title="Anton Sergeenkov"
+          subtitle="React & Vue Frontend Developer"
+        />
+
+        <UiLinkButton
+          className={styles.telegram}
+          href={LIST_CONTACTS.telegram.url}
+          size="sm"
+          theme="dark"
+          icon={<TelegramLogo weight="fill" />}
+        >
+          Message on Telegram
+        </UiLinkButton>
       </div>
     </UiLayoutSection>
   )

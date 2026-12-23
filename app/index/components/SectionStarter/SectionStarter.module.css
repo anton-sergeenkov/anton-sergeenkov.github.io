@@ -1,97 +1,163 @@
 .wrapper {
-  --spacing: 45px;
-  background-color: var(--color-white);
-}
-
-.container {
-  display: flex;
-  background-image: var(--bg-gradient-blue-violet);
-}
-
-.container .logo {
-  width: 300px;
-  height: auto;
-  flex-shrink: 0;
   position: relative;
-  top: 0;
-  left: 0;
-  background-image: var(--bg-gradient-blue-violet-darker);
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background-image: linear-gradient(
+    180deg,
+    #f3f7fd 0%,
+    var(--color-white) 100%
+  );
 }
-
-.container .logo::after {
+/* Мягкое сиреневое пятно за фото */
+.wrapper::before {
   content: "";
-  display: block;
-  width: 100%;
-  height: 100%;
-  background-image: url(./img/avatar.png);
-  background-position: center center;
-  background-size: cover;
-  background-repeat: no-repeat;
+  position: absolute;
+  top: -160px;
+  right: -120px;
+  width: 640px;
+  height: 640px;
+  border-radius: 50%;
+  background-image: radial-gradient(
+    circle,
+    rgba(102, 115, 255, 0.14),
+    transparent 65%
+  );
+  pointer-events: none;
 }
 
-.container .content {
-  padding: var(--spacing);
-  width: 100%;
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  align-items: center;
+  gap: 64px;
+  padding: 72px 0 56px;
+}
 
-  .textHeader {
-    margin: 0;
-    padding: 0;
-    margin-bottom: 25px;
-    line-height: 1;
-  }
-  .h1 {
-    font-size: 24px;
-    text-align: left;
-    font-weight: 400;
-  }
-  .h2 {
-    font-size: 24px;
-    font-weight: normal;
-  }
+/***************************************************
+CONTENT
+/***************************************************/
+/* Пять групп — плашка, имя с должностью, описание, кнопки, соцсети —
+   с одинаковым отступом между ними. У текста межстрочная пустота сверху
+   и снизу обрезана (text-box), поэтому отступ считается от букв:
+   от верха заглавных и от базовой линии */
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  /* Ширина колонки — основа для cqi в размерах имени и должности */
+  container-type: inline-size;
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Имя и должность — 26px. На узком экране размер уменьшается ровно
+   настолько, чтобы строка влезла в колонку: при 26px имя занимает
+   около 9.5 своих размеров шрифта, должность — около 14.5 */
+.name {
+  margin: 0;
+  font-size: min(26px, 10.4cqi);
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  text-box: trim-both cap alphabetic;
+  text-transform: uppercase;
+}
+
+/* Градиент UiTextGradient рисуется только внутри блока, а после обрезки
+   хвосты и верхушки букв выходят за него: расширяем фон отступами
+   и возвращаем место отрицательными полями — текст не сдвигается */
+.role {
+  padding-block: 0.25em;
+  margin-block: -0.25em;
+  font-size: min(26px, 6.8cqi);
+  font-weight: 300;
+  line-height: 1.3;
+  text-box: trim-both cap alphabetic;
+  text-transform: uppercase;
+}
+
+.lead {
+  max-width: 580px;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.65;
+  text-wrap: pretty;
+  color: var(--text-muted);
+  text-box: trim-both cap alphabetic;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/***************************************************
+PHOTO
+Кольцо и плашку рисует UiAvatar, здесь — размер и место в сетке
+/***************************************************/
+.photo {
+  justify-self: center;
+  max-width: 300px;
+}
+
+/***************************************************
+STATS
+Колонки и подписи рисует UiStats. Полоса с градиентом и линией сверху —
+на всю ширину экрана, цифры в ней — по ширине контента (UiLayoutSection)
+/***************************************************/
+.statsBand {
+  position: relative;
+  border-top: 1px solid var(--line);
+  background-image: linear-gradient(
+    180deg,
+    #f3f7fd 0%,
+    var(--color-white) 100%
+  );
+}
+
+.stats {
+  padding: 32px 0;
 }
 
 /***************************************************
 ADAPTIVE
 /***************************************************/
-
-@media screen and (min-width: 930px) {
-  .container {
-    padding: 0 !important;
+@media screen and (max-width: 1024px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 48px;
+  }
+  /* Кольцо UiAvatar выходит за фото на 16px с каждой стороны:
+     268 + 32 = 300 — ровно колонка, кольцо не заходит за край контента */
+  .photo {
+    max-width: 268px;
   }
 }
 
-@media screen and (max-width: 930px) {
-  .container {
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
+/* До 900px две кнопки рядом с фото уже не помещаются в одну строку */
+@media screen and (max-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding-top: 48px;
   }
-
-  .container .logo {
-    margin: 0;
-    width: 200px;
-    height: 200px;
-    box-shadow: var(--box-shadow);
-    background: var(--color-gray-10);
-  }
-
-  .container .logo,
-  .container .logo::after {
-    border-radius: 50%;
-  }
-
-  .container .logo::after {
-    background-position: top top;
-  }
-
-  .container .content {
-    margin-top: 30px;
-    padding: 0;
+  .photo {
+    order: -1;
+    max-width: 240px;
   }
 }
 
 @media screen and (max-width: 600px) {
-  .container .logo {
-    margin: auto;
+  .lead {
+    font-size: 16px;
   }
 }

@@ -1,41 +1,17 @@
-import cn from "classnames"
-
-import {
-  UiHeaderSection,
-  UiLayoutSection,
-  UiTypography,
-  UiTextGradient,
-} from "sawyer-ui"
+import { UiLayoutSection, UiListCards, UiSectionTitle } from "sawyer-ui"
 
 import { summary } from "./data/summary"
 
-import styles from "./SectionSummary.module.css"
+import ui from "../../styles/ui.module.css"
 
 const SectionSummary: React.FC = () => {
   return (
-    <UiLayoutSection className={styles.wrapper}>
-      <div className={cn(styles.container)} id="projects">
-        <UiHeaderSection isUppercase>Summary</UiHeaderSection>
-
-        <div className={styles.wrapperList}>
-          {summary.map((elementSummary, indexSummary) => (
-            <div key={indexSummary}>
-              <UiTypography className={styles.title} noSpacing tag="h3">
-                {elementSummary.title}
-              </UiTypography>
-
-              <ul>
-                {elementSummary.items.map((elementItem, indexItem) => (
-                  <li className={styles.item} key={indexItem}>
-                    {elementItem}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </div>
-    </UiLayoutSection>
+    <section className={ui.section} id="summary">
+      <UiLayoutSection isSpacingY={false}>
+        <UiSectionTitle eyebrow="Summary" title="Experience and approach" />
+        <UiListCards list={summary} />
+      </UiLayoutSection>
+    </section>
   )
 }
 
