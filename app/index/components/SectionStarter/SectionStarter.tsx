@@ -17,7 +17,6 @@ import { ROUTES_CV } from "@/routes/routes"
 
 import avatar from "./img/avatar.png"
 
-import ui from "../../styles/ui.module.css"
 import styles from "./SectionStarter.module.css"
 
 const LIST_STATS: IUiStatsItem[] = [
@@ -50,7 +49,6 @@ const SectionStarter: React.FC = () => {
 
             <div className={styles.actions}>
               <UiLinkButton
-                className={ui.buttonRegular}
                 href={LIST_CONTACTS.telegram.url}
                 theme="dark"
                 icon={<TelegramLogo weight="fill" />}
@@ -59,7 +57,6 @@ const SectionStarter: React.FC = () => {
               </UiLinkButton>
 
               <UiMenuDropdown
-                className={ui.buttonRegular}
                 title="Download CV"
                 variant="outline"
                 theme="dark"
