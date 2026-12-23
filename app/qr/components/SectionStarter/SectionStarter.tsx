@@ -1,4 +1,4 @@
-import { UiLayoutSection, UiQrCard, UiSectionTitle } from "sawyer-ui"
+import { UiLayoutSection, UiQrPanel, UiSectionTitle } from "sawyer-ui"
 
 import { LIST_QR } from "./data/qr"
 
@@ -9,11 +9,7 @@ const SectionStarter: React.FC = () => {
     <UiLayoutSection className={styles.wrapper} background="blue-white">
       <UiSectionTitle eyebrow="QR Codes" title="Scan to connect with me" />
 
-      <div className={styles.list}>
-        {LIST_QR.map((item) => (
-          <UiQrCard key={item.title} {...item} />
-        ))}
-      </div>
+      <UiQrPanel list={LIST_QR} />
     </UiLayoutSection>
   )
 }

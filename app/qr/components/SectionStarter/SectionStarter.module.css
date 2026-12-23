@@ -2,28 +2,3 @@
 .wrapper {
   flex-grow: 1;
 }
-
-.list {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-}
-
-/***************************************************
-ADAPTIVE
-/***************************************************/
-/* Уже 1140px адрес сайта под кодом не помещается в четверть ряда.
-   Ширина ограничена, чтобы коды не были слишком крупными */
-@media screen and (max-width: 1140px) {
-  .list {
-    grid-template-columns: repeat(2, 1fr);
-    max-width: 720px;
-  }
-}
-
-@media screen and (max-width: 570px) {
-  .list {
-    grid-template-columns: 1fr;
-    max-width: 400px;
-  }
-}

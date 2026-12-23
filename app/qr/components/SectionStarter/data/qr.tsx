@@ -4,35 +4,19 @@ import {
   LinkedinLogo,
   TelegramLogo,
 } from "@phosphor-icons/react/ssr"
-import type { IStaticImageData, IUiQrCardLink } from "sawyer-ui"
+import type { IUiQrPanelItem } from "sawyer-ui"
 
 import { LIST_CONTACTS } from "@/data/contacts"
 
-import qrInstagram from "./img/qr-instagram.svg"
 import qrTelegram from "./img/qr-telegram.svg"
+import qrInstagram from "./img/qr-instagram.svg"
 import qrLinkedin from "./img/qr-linkedin.svg"
 import qrWebsite from "./img/qr-website.svg"
-
-interface IListQR {
-  title: string
-  icon: React.ReactNode
-  img: IStaticImageData
-  link: IUiQrCardLink
-}
 
 // Коды — готовые файлы, адрес записан внутри картинки. Поменялся адрес
 // в LIST_CONTACTS — файл нужно создать заново: Storybook sawyer-ui,
 // New/UiQrCode → Download, minModules: 37 (одинаковая сетка у всех кодов)
-export const LIST_QR: IListQR[] = [
-  {
-    title: LIST_CONTACTS.instagram.title,
-    icon: <InstagramLogo />,
-    img: qrInstagram,
-    link: {
-      title: LIST_CONTACTS.instagram.username,
-      href: LIST_CONTACTS.instagram.url,
-    },
-  },
+export const LIST_QR: IUiQrPanelItem[] = [
   {
     title: LIST_CONTACTS.telegram.title,
     icon: <TelegramLogo />,
@@ -40,6 +24,15 @@ export const LIST_QR: IListQR[] = [
     link: {
       title: LIST_CONTACTS.telegram.username,
       href: LIST_CONTACTS.telegram.url,
+    },
+  },
+  {
+    title: LIST_CONTACTS.instagram.title,
+    icon: <InstagramLogo />,
+    img: qrInstagram,
+    link: {
+      title: LIST_CONTACTS.instagram.username,
+      href: LIST_CONTACTS.instagram.url,
     },
   },
   {
