@@ -1,21 +1,26 @@
-import type { IMenuItem, IUiMenuDropdownItem } from "sawyer-ui"
+import { QrCode, Stack, User } from "@phosphor-icons/react/ssr"
+import type { IUiMenuDropdownItem } from "sawyer-ui"
 
 import { LIST_CONTACTS } from "@/data/contacts"
 
 // Пути со слешем на конце, как адреса страниц (trailingSlash в next.config.js):
-// по совпадению с текущим адресом подсвечивается активный пункт меню
-export const ROUTES: IMenuItem[] = [
+// по совпадению с текущим адресом подсвечивается активный пункт меню.
+// startIcon видна только в мобильном меню «Menu»
+export const ROUTES: IUiMenuDropdownItem[] = [
   {
     title: "Profile",
     path: "/",
+    startIcon: <User />,
   },
   {
     title: "Technologies Stack",
     path: "/stack/",
+    startIcon: <Stack />,
   },
   {
     title: "QR",
     path: "/qr/",
+    startIcon: <QrCode />,
   },
 ]
 
@@ -24,11 +29,11 @@ export const ROUTES_CV: IUiMenuDropdownItem[] = [
   {
     title: "English version",
     path: LIST_CONTACTS.cv_en.url,
-    icon: "pdf",
+    endIcon: "pdf",
   },
   {
     title: "Russian version",
     path: LIST_CONTACTS.cv_ru.url,
-    icon: "pdf",
+    endIcon: "pdf",
   },
 ]
