@@ -5,7 +5,6 @@
   "scripts": {
     "dev": "next dev --webpack",
     "ui:local": "npm i --no-save ../sawyer-ui",
-    "ui:npm": "npm i",
     "build": "next build --webpack",
     "start": "next start",
     "gh-pages": "gh-pages -d out",

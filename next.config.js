@@ -6,7 +6,7 @@ const path = require("node:path")
 
 // sawyer-ui подключён локально (npm run ui:local): node_modules/sawyer-ui —
 // ссылка на соседнюю папку ../sawyer-ui, а не пакет из npm.
-// Подробнее: sawyer-ui/docs/docs/4. Local Package.mdx
+// Подробнее: sawyer-ui/docs/docs/Local Package.mdx
 const SAWYER_UI_DIR = path.join(__dirname, "node_modules", "sawyer-ui")
 const isSawyerUiLinked = (() => {
   try {
