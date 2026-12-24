@@ -1,33 +1,40 @@
 1:"$Sreact.fragment"
 2:"static/chunks/c16f53c3-48562147c0e072ee.js"
-3:"static/chunks/56-61fba4dd144280f7.js"
-4:"static/chunks/app/stack/page-60818c7c0eef9936.js"
-5:I[5645,["545","$2","56","$3","845","$4"],"UiProvider"]
+3:"static/chunks/635-66c962b2a094173e.js"
+4:"static/chunks/app/layout-da48734a0171d9e0.js"
+5:I[8777,["545","$2","635","$3","177","$4"],"default"]
 6:I[7121,[],""]
 7:I[4581,[],""]
-d:I[64,["545","$2","56","$3","845","$4"],"default"]
-e:I[4399,["545","$2","56","$3","845","$4"],"default"]
-f:I[5645,["545","$2","56","$3","845","$4"],"UiLayoutSection"]
-10:I[484,[],"OutletBoundary"]
-11:"$Sreact.suspense"
-14:"ViewportBoundary"
-15:I[484,[],"$14"]
-16:"MetadataBoundary"
-17:I[484,[],"$16"]
-18:I[6869,[],"IconMark"]
-:HL["/_next/static/css/e570e6463c685cf3.css","style"]
-:HL["/_next/static/css/01e8ebfa048198b9.css","style"]
-:HL["/_next/static/css/2769e6d8b5dc9ec7.css","style"]
-:HL["/_next/static/css/ea5c871c568489df.css","style"]
+d:"static/chunks/app/stack/page-fb093aacef9379ab.js"
+e:I[584,["545","$2","635","$3","845","$d"],"default"]
+f:I[4399,["545","$2","635","$3","845","$d"],"default"]
+10:I[9882,["545","$2","635","$3","845","$d"],"UiLayoutSection"]
+11:I[9882,["545","$2","635","$3","845","$d"],"UiProfile"]
+12:I[9882,["545","$2","635","$3","845","$d"],"UiSocialLinks"]
+18:"ViewportBoundary"
+19:I[484,[],"$18"]
+1a:"MetadataBoundary"
+1b:I[484,[],"$1a"]
+1c:"$Sreact.suspense"
+1d:I[6869,[],"IconMark"]
+:HL["/_next/static/css/b6db90ce58a25a63.css","style"]
+:HL["/_next/static/css/419b66db5eb16d2b.css","style"]
 9:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"children":[["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{"className":"Footer_wrapper__znyEu","theme":"header-footer","isSpacingY":false,"children":["$","div",null,{"className":"Footer_container__Mn8SS","children":[["$","span",null,{"className":"Footer_items__UTuj_ Footer_logoConteiner__Fiy48","children":[["$","div",null,{"className":"Footer_logo__ZNv_V"}],"Anton Sergeenkov"]}],["$","span",null,{"className":"Footer_items__UTuj_","children":"React & Vue Frontend Developer"}]]}]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2769e6d8b5dc9ec7.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/ea5c871c568489df.css","precedence":"next"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"children":[["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{"className":"Footer_wrapper__znyEu","theme":"header-footer","isSpacingY":false,"children":["$","div",null,{"className":"Footer_container__Mn8SS","children":[["$","$L11",null,{"img":{"src":"/_next/static/media/avatar.67da5320.png","height":368,"width":368,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAMAAADz0U65AAAAUVBMVEVMaXGLXknr5ODp4+CWblplOCmWXUrw6+nr5uPgwq05OS7q6uhkUUe7eWCDZFKkjoV0QyjbwbOWXUP////p5OPp5ePo5eL79vTOhXCZbVvfmnpknHmPAAAAF3RSTlMA6iDokiL1/vwMFop69dHhOeMxWvnWq+MuDbUAAAAJcEhZcwAACxIAAAsSAdLdfvwAAAA/SURBVAiZY2BAAjx8LJwgmpVRipELxBDilWABywiwsbEyMDAwcQtK8gtzMjAwi7Ozs4uLMjFwcLCzs4uIiwEALa4B1Hl589UAAAAASUVORK5CYII=","blurWidth":8,"blurHeight":8},"title":"Anton Sergeenkov","subtitle":"React & Vue Frontend Developer"}],["$","$L12",null,{"list":[{"icon":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":"1em","height":"1em","fill":"currentColor","viewBox":"0 0 256 256","children":[false,"$undefined",["$","path",null,{"d":"M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19Zm-61.14,36L78.15,126.35l-49.6-9.73ZM88,200V152.52l24.79,21.74Zm87.53,8L92.85,135.5l119-85.29Z"}]]}],"title":"Telegram","link":"https://t.me/anton_sergeenkov"},{"icon":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":"1em","height":"1em","fill":"currentColor","viewBox":"0 0 256 256","children":[false,"$undefined",["$","path",null,{"d":"M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"}]]}],"title":"LinkedIn","link":"https://www.linkedin.com/in/sergeenkov-anton"},{"icon":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":"1em","height":"1em","fill":"currentColor","viewBox":"0 0 256 256","children":[false,"$undefined",["$","path",null,{"d":"M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z"}]]}],"title":"GitHub","link":"https://github.com/anton-sergeenkov"},{"icon":"$L13","title":"Instagram","link":"https://www.instagram.com/anton.sergeenkov"}]}]]}]}]]}],["$L14","$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$9"}}]]
 a:[["children",{"s":"stack","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]}],"p":"$@b","v":null,"s":"$9"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e570e6463c685cf3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/01e8ebfa048198b9.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__className_00c9e0","children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Anton Sergeenkov. Frontend Developer (React / Vue)"}],["$","meta","1",{"name":"description","content":"Technologies Stack"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?de3dad026dc9e60c","type":"image/x-icon","sizes":"100x100"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"tsEIwbXFJ_CRHJzKYQRLW"}
-12:null
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b6db90ce58a25a63.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/419b66db5eb16d2b.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__className_6156b0","children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Anton Sergeenkov. Frontend Developer (React / Vue)"}],["$","meta","1",{"name":"description","content":"Technologies Stack"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?de3dad026dc9e60c","type":"image/x-icon","sizes":"100x100"}],["$","$L1d","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$9"}},"u":"$@1f","b":"siP91MGAHWo6MqWWP7MBg"}
+20:I[484,[],"OutletBoundary"]
+:HL["/_next/static/css/64e2b6e7caa79ada.css","style"]
+:HL["/_next/static/css/e9ef742080040695.css","style"]
+13:["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":"1em","height":"1em","fill":"currentColor","viewBox":"0 0 256 256","children":[false,"$undefined",["$","path",null,{"d":"M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"}]]}]
+14:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/64e2b6e7caa79ada.css","precedence":"next"}]
+15:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/e9ef742080040695.css","precedence":"next"}]
+16:["$","$L20",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
 9:300
-1a:true
+21:null
+1f:true
 9:C
 b:"$undefined"
 8:"$undefined"
-19:"$undefined"
-13:"$undefined"
+1e:"$undefined"
+17:"$undefined"
