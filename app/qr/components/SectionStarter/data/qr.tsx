@@ -15,7 +15,7 @@ import qrWebsite from "./img/qr-website.svg"
 
 // Коды — готовые файлы, адрес записан внутри картинки. Поменялся адрес
 // в LIST_CONTACTS — файл нужно создать заново: Storybook sawyer-ui,
-// New/UiQrCode → Download, minModules: 37 (одинаковая сетка у всех кодов)
+// QR/UiQrCode → Download, minModules: 37 (одинаковая сетка у всех кодов)
 export const LIST_QR: IUiQrPanelItem[] = [
   {
     title: LIST_CONTACTS.telegram.title,

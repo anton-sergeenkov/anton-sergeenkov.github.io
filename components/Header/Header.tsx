@@ -3,11 +3,9 @@
 import cn from "classnames"
 import { ROUTES, ROUTES_CV } from "@/routes/routes"
 
-import { UiLayoutHeader, UiMenuDropdown, UiMenuItemRoutes } from "sawyer-ui"
+import { UiLayoutHeader, UiMenuDropdown, UiMenuLink } from "sawyer-ui"
 
 import styles from "./Header.module.css"
-
-const THEME_MENU = "light-blue"
 
 const Header: React.FC = () => {
   return (
@@ -40,7 +38,7 @@ const Header: React.FC = () => {
         {/* Routes (Desktop) */}
         {ROUTES.map((element, index) => (
           <li className={cn(styles.desktop)} key={index}>
-            <UiMenuItemRoutes theme={THEME_MENU} item={element} />
+            <UiMenuLink item={element} />
           </li>
         ))}
       </ul>
