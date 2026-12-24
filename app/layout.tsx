@@ -1,7 +1,9 @@
-import { UiProvider } from "sawyer-ui"
-import { roboto } from "sawyer-ui/fonts"
 import "sawyer-ui/styles.css"
 import "./styles.css"
+
+import Providers from "@/components/Providers"
+
+import { roboto } from "./fonts"
 
 export const metadata = {
   title: "Anton Sergeenkov. Frontend Developer (React / Vue)",
@@ -14,8 +16,8 @@ const RootLayout: React.FC<IRootLayout> = (props) => {
   return (
     <html lang="en" className={roboto.className}>
       <body>
-        {/* Провайдер Mantine с темой sawyer-ui: без него компоненты пакета не работают */}
-        <UiProvider>{children}</UiProvider>
+        {/* Провайдер sawyer-ui: без него компоненты пакета не работают */}
+        <Providers>{children}</Providers>
       </body>
     </html>
   )

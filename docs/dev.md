@@ -3,7 +3,8 @@
 ## Development
 - Ui-Kit подключается как npm-пакет `sawyer-ui` https://www.npmjs.com/package/sawyer-ui
 - Обновление пакета: `npm i sawyer-ui@latest`
-- Компоненты sawyer-ui построены на Mantine и работают внутри `UiProvider` — он подключён в `app/layout.tsx`
+- Компоненты sawyer-ui построены на Mantine и работают внутри `UiProvider` — он подключён в `components/Providers`. Туда же передаются `Link` и текущий путь из Next.js
+- Шрифт Roboto подключён в `app/fonts.ts`
 - Next.js 16 запускается со сборщиком webpack (`next dev --webpack`, `next build --webpack`): опция `experimental.cssChunking` в `next.config.js` работает только с webpack
 - Линтер: `npm run lint` (ESLint, flat config в `eslint.config.mjs`)
 - Адреса страниц со слешем на конце (`trailingSlash: true` в `next.config.js`): `/stack/`. Пути в `routes/routes.ts` указываются так же — по ним подсвечивается активный пункт меню
