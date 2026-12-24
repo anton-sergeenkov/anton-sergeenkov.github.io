@@ -1,4 +1,4 @@
-/* Кнопки CV и Menu — UiMenuDropdown в размере и со шрифтом пунктов меню:
+/* Кнопки CV и Menu — UiNavDropdown в размере и со шрифтом пунктов меню:
    меньше, чем size="sm" (36px) */
 .toggle {
   gap: 11px;

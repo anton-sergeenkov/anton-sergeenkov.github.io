@@ -4,7 +4,7 @@ import {
   UiBadge,
   UiLayoutSection,
   UiLinkButton,
-  UiMenuDropdown,
+  UiNavDropdown,
   UiSocialLinks,
   UiStats,
   UiTextGradient,
@@ -56,7 +56,7 @@ const SectionStarter: React.FC = () => {
                 Message on Telegram
               </UiLinkButton>
 
-              <UiMenuDropdown
+              <UiNavDropdown
                 title="Download CV"
                 variant="outline"
                 theme="dark"

@@ -1,12 +1,12 @@
 import { QrCode, Stack, User } from "@phosphor-icons/react/ssr"
-import type { IUiMenuDropdownItem } from "sawyer-ui"
+import type { IUiNavDropdownItem } from "sawyer-ui"
 
 import { LIST_CONTACTS } from "@/data/contacts"
 
 // Пути со слешем на конце, как адреса страниц (trailingSlash в next.config.js):
 // по совпадению с текущим адресом подсвечивается активный пункт меню.
 // startIcon видна только в мобильном меню «Menu»
-export const ROUTES: IUiMenuDropdownItem[] = [
+export const ROUTES: IUiNavDropdownItem[] = [
   {
     title: "Profile",
     path: "/",
@@ -25,7 +25,7 @@ export const ROUTES: IUiMenuDropdownItem[] = [
 ]
 
 // CV — меню в шапке и на первом экране главной, со значком типа файла
-export const ROUTES_CV: IUiMenuDropdownItem[] = [
+export const ROUTES_CV: IUiNavDropdownItem[] = [
   {
     title: "English version",
     path: LIST_CONTACTS.cv_en.url,
