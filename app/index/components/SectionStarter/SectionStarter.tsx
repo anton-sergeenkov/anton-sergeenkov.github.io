@@ -2,9 +2,9 @@ import { Code, DownloadSimple, TelegramLogo } from "@phosphor-icons/react/ssr"
 import {
   UiAvatar,
   UiBadge,
-  UiSection,
-  UiLinkButton,
+  UiButton,
   UiNavDropdown,
+  UiSection,
   UiSocialLinks,
   UiStats,
   UiTextGradient,
@@ -48,13 +48,13 @@ const SectionStarter: React.FC = () => {
             </p>
 
             <div className={styles.actions}>
-              <UiLinkButton
+              <UiButton
                 href={LIST_CONTACTS.telegram.url}
                 theme="dark"
-                icon={<TelegramLogo weight="fill" />}
+                leftSection={<TelegramLogo weight="fill" />}
               >
                 Message on Telegram
-              </UiLinkButton>
+              </UiButton>
 
               <UiNavDropdown
                 label="Download CV"

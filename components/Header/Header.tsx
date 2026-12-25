@@ -29,7 +29,7 @@ const Header: React.FC = () => {
             label="Menu"
             type="routes"
             size="sm"
-            variant="text"
+            variant="subtle"
             theme="dark"
             data={ROUTES}
           />
