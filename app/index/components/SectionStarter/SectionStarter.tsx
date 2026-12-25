@@ -20,10 +20,10 @@ import avatar from "./img/avatar.png"
 import styles from "./SectionStarter.module.css"
 
 const LIST_STATS: IUiStatsItem[] = [
-  { value: "7", unit: "years", title: "in Frontend Development" },
-  { value: "6", unit: "years", title: "with React" },
-  { value: "2", unit: "years", title: "with Vue.js" },
-  { value: "1", unit: "year", title: "with Svelte" },
+  { value: "7", unit: "years", label: "in Frontend Development" },
+  { value: "6", unit: "years", label: "with React" },
+  { value: "2", unit: "years", label: "with Vue.js" },
+  { value: "1", unit: "year", label: "with Svelte" },
 ]
 
 const SectionStarter: React.FC = () => {
@@ -70,12 +70,12 @@ const SectionStarter: React.FC = () => {
               />
             </div>
 
-            <UiSocialLinks list={LIST_SOCIALS} />
+            <UiSocialLinks data={LIST_SOCIALS} />
           </div>
 
           <UiAvatar
             className={styles.photo}
-            img={avatar}
+            src={avatar}
             alt="Anton Sergeenkov"
             badge="Let's Code"
             badgeIcon={<Code />}
@@ -85,7 +85,7 @@ const SectionStarter: React.FC = () => {
 
       <div className={styles.statsBand}>
         <UiSection withPaddingY={false}>
-          <UiStats className={styles.stats} list={LIST_STATS} />
+          <UiStats className={styles.stats} data={LIST_STATS} />
         </UiSection>
       </div>
     </section>

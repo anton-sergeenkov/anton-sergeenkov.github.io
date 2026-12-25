@@ -11,12 +11,12 @@ const Footer: React.FC = () => {
     <UiSection className={styles.wrapper} withPaddingY={false}>
       <div className={styles.container}>
         <UiProfile
-          img={avatar}
+          src={avatar}
           title="Anton Sergeenkov"
-          subtitle="React & Vue Frontend Developer"
+          description="React & Vue Frontend Developer"
         />
 
-        <UiSocialLinks list={LIST_SOCIALS} />
+        <UiSocialLinks data={LIST_SOCIALS} />
       </div>
     </UiSection>
   )
