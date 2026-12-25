@@ -7,7 +7,7 @@ import {
   UiSection,
   UiSocialLinks,
   UiStats,
-  UiTextGradient,
+  UiTypography,
 } from "sawyer-ui"
 import type { IUiStatsItem } from "sawyer-ui"
 
@@ -36,9 +36,14 @@ const SectionStarter: React.FC = () => {
 
             <div className={styles.heading}>
               <h1 className={styles.name}>Anton Sergeenkov</h1>
-              <UiTextGradient theme="blue-lightblue" className={styles.role}>
+              <UiTypography
+                className={styles.role}
+                component="p"
+                theme="blue-lightblue"
+                withSpacing={false}
+              >
                 Senior Frontend Developer
-              </UiTextGradient>
+              </UiTypography>
             </div>
 
             <p className={styles.lead}>
