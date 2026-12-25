@@ -32,7 +32,7 @@ const SectionStarter: React.FC = () => {
       <UiLayoutSection background="blue-white" isSpacingY={false}>
         <div className={styles.grid}>
           <div className={styles.content}>
-            <UiBadge>React · Vue · Svelte</UiBadge>
+            <UiBadge variant="dot">React · Vue · Svelte</UiBadge>
 
             <div className={styles.heading}>
               <h1 className={styles.name}>Anton Sergeenkov</h1>
@@ -57,11 +57,11 @@ const SectionStarter: React.FC = () => {
               </UiLinkButton>
 
               <UiNavDropdown
-                title="Download CV"
+                label="Download CV"
                 variant="outline"
                 theme="dark"
-                icon={<DownloadSimple />}
-                list={ROUTES_CV}
+                leftSection={<DownloadSimple />}
+                data={ROUTES_CV}
               />
             </div>
 

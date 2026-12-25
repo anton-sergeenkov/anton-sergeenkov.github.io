@@ -9,7 +9,7 @@ const SectionStarter: React.FC = () => {
     <UiLayoutSection className={styles.wrapper} background="blue-white">
       <UiSectionTitle eyebrow="QR Codes" title="Scan to connect with me" />
 
-      <UiQrPanel list={LIST_QR} />
+      <UiQrPanel data={LIST_QR} />
     </UiLayoutSection>
   )
 }

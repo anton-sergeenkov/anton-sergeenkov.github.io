@@ -15,10 +15,10 @@ const Header: React.FC = () => {
         <li>
           <UiNavDropdown
             className={styles.toggle}
-            title="CV"
+            label="CV"
             size="sm"
             theme="blue"
-            list={ROUTES_CV}
+            data={ROUTES_CV}
           />
         </li>
 
@@ -26,19 +26,19 @@ const Header: React.FC = () => {
         <li className={cn(styles.mobile)}>
           <UiNavDropdown
             className={styles.toggle}
-            title="Menu"
+            label="Menu"
             type="routes"
             size="sm"
             variant="text"
             theme="dark"
-            list={ROUTES}
+            data={ROUTES}
           />
         </li>
 
         {/* Routes (Desktop) */}
         {ROUTES.map((element, index) => (
           <li className={cn(styles.desktop)} key={index}>
-            <UiNavLink item={element} />
+            <UiNavLink label={element.label} href={element.href} />
           </li>
         ))}
       </ul>

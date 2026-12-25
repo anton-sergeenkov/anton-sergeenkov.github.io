@@ -4,7 +4,7 @@
 
 import { LIST_TECHNOLOGIES_STACK } from "@/data/stack"
 import {
-  UiChips,
+  UiBadge,
   UiLayoutSection,
   UiLayoutPaper,
   UiSectionTitle,
@@ -28,7 +28,9 @@ const SectionStarter: React.FC = () => {
             <ul className={styles.list}>
               {elementStack.items.map((itemStack, indexStack) => (
                 <li key={indexStack} className={styles.listItem}>
-                  <UiChips items={itemStack} className={styles.chips} />
+                  {itemStack.map((title, index) => (
+                    <UiBadge key={index}>{title}</UiBadge>
+                  ))}
                 </li>
               ))}
             </ul>

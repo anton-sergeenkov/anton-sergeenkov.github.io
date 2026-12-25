@@ -18,39 +18,39 @@ import qrWebsite from "./img/qr-website.svg"
 // QR/UiQrCode → Download, minModules: 37 (одинаковая сетка у всех кодов)
 export const LIST_QR: IUiQrPanelItem[] = [
   {
-    title: LIST_CONTACTS.telegram.title,
+    label: LIST_CONTACTS.telegram.title,
     icon: <TelegramLogo />,
-    img: qrTelegram,
+    src: qrTelegram,
     link: {
-      title: LIST_CONTACTS.telegram.username,
+      label: LIST_CONTACTS.telegram.username,
       href: LIST_CONTACTS.telegram.url,
     },
   },
   {
-    title: LIST_CONTACTS.instagram.title,
+    label: LIST_CONTACTS.instagram.title,
     icon: <InstagramLogo />,
-    img: qrInstagram,
+    src: qrInstagram,
     link: {
-      title: LIST_CONTACTS.instagram.username,
+      label: LIST_CONTACTS.instagram.username,
       href: LIST_CONTACTS.instagram.url,
     },
   },
   {
-    title: LIST_CONTACTS.linkedin.title,
+    label: LIST_CONTACTS.linkedin.title,
     icon: <LinkedinLogo />,
-    img: qrLinkedin,
+    src: qrLinkedin,
     link: {
-      title: LIST_CONTACTS.linkedin.username,
+      label: LIST_CONTACTS.linkedin.username,
       href: LIST_CONTACTS.linkedin.url,
     },
   },
   {
-    title: LIST_CONTACTS.website.title,
+    label: LIST_CONTACTS.website.title,
     icon: <Globe />,
-    img: qrWebsite,
+    src: qrWebsite,
     link: {
       // Имени у сайта нет — адрес без https://
-      title: new URL(LIST_CONTACTS.website.url).host,
+      label: new URL(LIST_CONTACTS.website.url).host,
       href: LIST_CONTACTS.website.url,
     },
   },
