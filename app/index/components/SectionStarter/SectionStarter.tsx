@@ -20,10 +20,10 @@ import avatar from "./img/avatar.png"
 import styles from "./SectionStarter.module.css"
 
 const LIST_STATS: IUiStatsItem[] = [
-  { value: "7", unit: "years", label: "in Frontend Development" },
-  { value: "6", unit: "years", label: "with React" },
-  { value: "2", unit: "years", label: "with Vue.js" },
-  { value: "1", unit: "year", label: "with Svelte" },
+  { value: "7", suffix: "years", label: "in Frontend Development" },
+  { value: "6", suffix: "years", label: "with React" },
+  { value: "2", suffix: "years", label: "with Vue.js" },
+  { value: "1", suffix: "year", label: "with Svelte" },
 ]
 
 const SectionStarter: React.FC = () => {

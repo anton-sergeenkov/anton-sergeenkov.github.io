@@ -12,8 +12,8 @@ const Footer: React.FC = () => {
       <div className={styles.container}>
         <UiProfile
           src={avatar}
-          title="Anton Sergeenkov"
-          description="React & Vue Frontend Developer"
+          name="Anton Sergeenkov"
+          secondaryText="React & Vue Frontend Developer"
         />
 
         <UiSocialLinks data={LIST_SOCIALS} />
