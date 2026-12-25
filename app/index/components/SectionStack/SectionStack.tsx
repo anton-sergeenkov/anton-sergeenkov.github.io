@@ -7,17 +7,15 @@ import ui from "../../styles/ui.module.css"
 // Основной стек: группы технологий карточками, весь стек — на странице /stack/
 const SectionStack: React.FC = () => {
   return (
-    <section className={ui.section}>
-      <UiSection withPaddingY={false}>
-        <UiSectionTitle
-          eyebrow="Stack"
-          title="Technologies I work with"
-          action={{ label: "All technologies", href: "/stack/" }}
-        />
+    <UiSection component="section" className={ui.section} withPaddingY={false}>
+      <UiSectionTitle
+        eyebrow="Stack"
+        title="Technologies I work with"
+        action={{ label: "All technologies", href: "/stack/" }}
+      />
 
-        <UiChipsCards data={LIST_STACK} />
-      </UiSection>
-    </section>
+      <UiChipsCards data={LIST_STACK} />
+    </UiSection>
   )
 }
 

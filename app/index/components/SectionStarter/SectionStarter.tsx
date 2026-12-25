@@ -83,11 +83,9 @@ const SectionStarter: React.FC = () => {
         </div>
       </UiSection>
 
-      <div className={styles.statsBand}>
-        <UiSection withPaddingY={false}>
-          <UiStats className={styles.stats} data={LIST_STATS} />
-        </UiSection>
-      </div>
+      <UiSection className={styles.statsBand} withPaddingY={false}>
+        <UiStats className={styles.stats} data={LIST_STATS} />
+      </UiSection>
     </section>
   )
 }
