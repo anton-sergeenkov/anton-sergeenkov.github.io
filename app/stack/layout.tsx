@@ -6,7 +6,7 @@ export const metadata = {
 const RootLayout: React.FC<IRootLayout> = (props) => {
   const { children } = props
 
-  return <main>{children}</main>
+  return children
 }
 
 export default RootLayout

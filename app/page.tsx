@@ -1,3 +1,5 @@
+import { UiPage } from "sawyer-ui"
+
 import Header from "@/components/Header"
 import Footer from "@/components/Footer"
 import SectionStarter from "./index/components/SectionStarter"
@@ -9,16 +11,12 @@ import ui from "./index/styles/ui.module.css"
 
 const App: React.FC = () => {
   return (
-    <div className={ui.page}>
-      <Header />
-      <main>
-        <SectionStarter />
-        <SectionStack />
-        <SectionProjects />
-        <SectionSummary />
-      </main>
-      <Footer />
-    </div>
+    <UiPage className={ui.page} header={<Header />} footer={<Footer />}>
+      <SectionStarter />
+      <SectionStack />
+      <SectionProjects />
+      <SectionSummary />
+    </UiPage>
   )
 }
 
