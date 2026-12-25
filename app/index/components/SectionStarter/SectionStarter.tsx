@@ -2,7 +2,7 @@ import { Code, DownloadSimple, TelegramLogo } from "@phosphor-icons/react/ssr"
 import {
   UiAvatar,
   UiBadge,
-  UiLayoutSection,
+  UiSection,
   UiLinkButton,
   UiNavDropdown,
   UiSocialLinks,
@@ -29,7 +29,7 @@ const LIST_STATS: IUiStatsItem[] = [
 const SectionStarter: React.FC = () => {
   return (
     <section className={styles.wrapper}>
-      <UiLayoutSection background="blue-white" isSpacingY={false}>
+      <UiSection background="blue-white" isSpacingY={false}>
         <div className={styles.grid}>
           <div className={styles.content}>
             <UiBadge variant="dot">React · Vue · Svelte</UiBadge>
@@ -76,12 +76,12 @@ const SectionStarter: React.FC = () => {
             badgeIcon={<Code />}
           />
         </div>
-      </UiLayoutSection>
+      </UiSection>
 
       <div className={styles.statsBand}>
-        <UiLayoutSection isSpacingY={false}>
+        <UiSection isSpacingY={false}>
           <UiStats className={styles.stats} list={LIST_STATS} />
-        </UiLayoutSection>
+        </UiSection>
       </div>
     </section>
   )

@@ -1,4 +1,4 @@
-import type { IUiLayoutCardsItems } from "sawyer-ui"
+import type { IUiProjectCardsItem } from "sawyer-ui"
 
 import coverLetscode from "./img/letscode.svg"
 import coverBerserker from "./img/berserker.svg"
@@ -7,7 +7,7 @@ import coverHike from "./img/hike.svg"
 import coverJedicoffee from "./img/jedicoffee.svg"
 import coverUikit from "./img/ui-kit.svg"
 
-export const LIST_PROJECTS: IUiLayoutCardsItems[] = [
+export const LIST_PROJECTS: IUiProjectCardsItem[] = [
   // Developer
   {
     title: 'Educational project "Let\'s Code"',

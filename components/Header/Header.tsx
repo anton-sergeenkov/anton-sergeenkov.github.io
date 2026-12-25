@@ -3,13 +3,13 @@
 import cn from "classnames"
 import { ROUTES, ROUTES_CV } from "@/routes/routes"
 
-import { UiLayoutHeader, UiNavDropdown, UiNavLink } from "sawyer-ui"
+import { UiHeader, UiNavDropdown, UiNavLink } from "sawyer-ui"
 
 import styles from "./Header.module.css"
 
 const Header: React.FC = () => {
   return (
-    <UiLayoutHeader>
+    <UiHeader>
       <ul>
         {/* Links (Desktop + Mobile) */}
         <li>
@@ -42,7 +42,7 @@ const Header: React.FC = () => {
           </li>
         ))}
       </ul>
-    </UiLayoutHeader>
+    </UiHeader>
   )
 }
 

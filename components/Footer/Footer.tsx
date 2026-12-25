@@ -1,4 +1,4 @@
-import { UiLayoutSection, UiProfile, UiSocialLinks } from "sawyer-ui"
+import { UiProfile, UiSection, UiSocialLinks } from "sawyer-ui"
 
 // То же фото, что на первом экране главной: браузер берёт его из кеша
 import avatar from "@/app/index/components/SectionStarter/img/avatar.png"
@@ -8,7 +8,7 @@ import styles from "./Footer.module.css"
 
 const Footer: React.FC = () => {
   return (
-    <UiLayoutSection
+    <UiSection
       className={styles.wrapper}
       theme="header-footer"
       isSpacingY={false}
@@ -22,7 +22,7 @@ const Footer: React.FC = () => {
 
         <UiSocialLinks list={LIST_SOCIALS} />
       </div>
-    </UiLayoutSection>
+    </UiSection>
   )
 }
 

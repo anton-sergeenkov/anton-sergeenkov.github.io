@@ -1,4 +1,4 @@
-import { UiChipsCards, UiLayoutSection, UiSectionTitle } from "sawyer-ui"
+import { UiChipsCards, UiSection, UiSectionTitle } from "sawyer-ui"
 
 import { LIST_STACK } from "./data/stack"
 
@@ -8,7 +8,7 @@ import ui from "../../styles/ui.module.css"
 const SectionStack: React.FC = () => {
   return (
     <section className={ui.section}>
-      <UiLayoutSection isSpacingY={false}>
+      <UiSection isSpacingY={false}>
         <UiSectionTitle
           eyebrow="Stack"
           title="Technologies I work with"
@@ -16,7 +16,7 @@ const SectionStack: React.FC = () => {
         />
 
         <UiChipsCards list={LIST_STACK} />
-      </UiLayoutSection>
+      </UiSection>
     </section>
   )
 }

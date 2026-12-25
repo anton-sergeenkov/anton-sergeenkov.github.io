@@ -5,8 +5,8 @@
 import { LIST_TECHNOLOGIES_STACK } from "@/data/stack"
 import {
   UiBadge,
-  UiLayoutSection,
-  UiLayoutPaper,
+  UiSection,
+  UiPaper,
   UiSectionTitle,
   UiTypography,
 } from "sawyer-ui"
@@ -15,12 +15,12 @@ import styles from "./SectionStarter.module.css"
 
 const SectionStarter: React.FC = () => {
   return (
-    <UiLayoutSection background="blue-white">
+    <UiSection background="blue-white">
       <UiSectionTitle eyebrow="Stack" title="All technologies I work with" />
 
       <div className={styles.containerItems}>
         {LIST_TECHNOLOGIES_STACK.map((elementStack, elementIndex) => (
-          <UiLayoutPaper key={elementIndex} className={styles.item}>
+          <UiPaper key={elementIndex} className={styles.item}>
             <UiTypography className={styles.title}>
               {elementStack.title}
             </UiTypography>
@@ -34,10 +34,10 @@ const SectionStarter: React.FC = () => {
                 </li>
               ))}
             </ul>
-          </UiLayoutPaper>
+          </UiPaper>
         ))}
       </div>
-    </UiLayoutSection>
+    </UiSection>
   )
 }
 
