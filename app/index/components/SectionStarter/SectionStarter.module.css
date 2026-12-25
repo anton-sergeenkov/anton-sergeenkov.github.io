@@ -1,4 +1,4 @@
-/* Фон с сиреневым пятном за фото — UiSection, background="blue-white" */
+/* Фон с сиреневым пятном за фото — UiSection, theme="blue-white" */
 .wrapper {
   border-bottom: 1px solid var(--line);
 }

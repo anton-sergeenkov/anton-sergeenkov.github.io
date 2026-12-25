@@ -9,7 +9,7 @@ import styles from "./SectionProjects.module.css"
 const SectionProjects: React.FC = () => {
   return (
     <section className={cn(ui.section, ui.sectionSurface)} id="projects">
-      <UiSection isSpacingY={false}>
+      <UiSection withPaddingY={false}>
         <UiSectionTitle
           eyebrow="Projects"
           title="Things I build and run"
@@ -17,9 +17,9 @@ const SectionProjects: React.FC = () => {
         />
 
         <UiProjectCards
-          items={LIST_PROJECTS}
+          data={LIST_PROJECTS}
           themeLink="dark-arrow"
-          classes={{
+          classNames={{
             item: styles.card,
           }}
         />

@@ -29,7 +29,7 @@ const LIST_STATS: IUiStatsItem[] = [
 const SectionStarter: React.FC = () => {
   return (
     <section className={styles.wrapper}>
-      <UiSection background="blue-white" isSpacingY={false}>
+      <UiSection theme="blue-white" withPaddingY={false}>
         <div className={styles.grid}>
           <div className={styles.content}>
             <UiBadge variant="dot">React · Vue · Svelte</UiBadge>
@@ -79,7 +79,7 @@ const SectionStarter: React.FC = () => {
       </UiSection>
 
       <div className={styles.statsBand}>
-        <UiSection isSpacingY={false}>
+        <UiSection withPaddingY={false}>
           <UiStats className={styles.stats} list={LIST_STATS} />
         </UiSection>
       </div>

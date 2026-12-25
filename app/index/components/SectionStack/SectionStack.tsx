@@ -8,14 +8,14 @@ import ui from "../../styles/ui.module.css"
 const SectionStack: React.FC = () => {
   return (
     <section className={ui.section}>
-      <UiSection isSpacingY={false}>
+      <UiSection withPaddingY={false}>
         <UiSectionTitle
           eyebrow="Stack"
           title="Technologies I work with"
-          action={{ title: "All technologies", href: "/stack/" }}
+          action={{ label: "All technologies", href: "/stack/" }}
         />
 
-        <UiChipsCards list={LIST_STACK} />
+        <UiChipsCards data={LIST_STACK} />
       </UiSection>
     </section>
   )

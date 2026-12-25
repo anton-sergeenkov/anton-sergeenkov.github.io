@@ -11,39 +11,39 @@ export const LIST_PROJECTS: IUiProjectCardsItem[] = [
   // Developer
   {
     title: 'Educational project "Let\'s Code"',
-    link: "https://letscode-dev.github.io/",
-    img: coverLetscode,
+    href: "https://letscode-dev.github.io/",
+    src: coverLetscode,
     description: "School of Frontend Development, courses and mentoring",
     links: [
-      { name: "Website", link: "https://letscode-dev.github.io/" },
-      { name: "YouTube", link: "https://www.youtube.com/c/letscode-dev" },
+      { label: "Website", href: "https://letscode-dev.github.io/" },
+      { label: "YouTube", href: "https://www.youtube.com/c/letscode-dev" },
     ],
   },
   {
     title: "Habr Publications",
-    link: "https://habr.com/ru/users/anton-sergeenkov/articles/",
-    img: coverHabr,
+    href: "https://habr.com/ru/users/anton-sergeenkov/articles/",
+    src: coverHabr,
     description: "Development publications on website Habr",
     links: [
       {
-        name: "Habr",
-        link: "https://habr.com/ru/users/anton-sergeenkov/articles/",
+        label: "Habr",
+        href: "https://habr.com/ru/users/anton-sergeenkov/articles/",
       },
     ],
   },
   {
     title: 'Dev project "Sawyer-Ui"',
-    link: "https://anton-sergeenkov.github.io/sawyer-ui/",
-    img: coverUikit,
+    href: "https://anton-sergeenkov.github.io/sawyer-ui/",
+    src: coverUikit,
     description: "Ui-Kit for Developers",
     links: [
       {
-        name: "StoryBook",
-        link: "https://anton-sergeenkov.github.io/sawyer-ui/",
+        label: "StoryBook",
+        href: "https://anton-sergeenkov.github.io/sawyer-ui/",
       },
       {
-        name: "GitHub",
-        link: "https://github.com/anton-sergeenkov/sawyer-ui/",
+        label: "GitHub",
+        href: "https://github.com/anton-sergeenkov/sawyer-ui/",
       },
     ],
   },
@@ -51,36 +51,36 @@ export const LIST_PROJECTS: IUiProjectCardsItem[] = [
   // Fun
   {
     title: 'Blog "Berserker"',
-    link: "https://dzen.ru/berserker",
-    img: coverBerserker,
+    href: "https://dzen.ru/berserker",
+    src: coverBerserker,
     description: "Blog about Scandinavian and Slavic mythology",
-    links: [{ name: "Yandex Dzen", link: "https://dzen.ru/berserker" }],
+    links: [{ label: "Yandex Dzen", href: "https://dzen.ru/berserker" }],
   },
   {
     title: "Travel project \"Hike 'n' Ride\"",
-    link: "https://t.me/hike_n_ride",
-    img: coverHike,
+    href: "https://t.me/hike_n_ride",
+    src: coverHike,
     description: "A project about traveling, hiking and mountains",
     links: [
       {
-        name: "Telegram Channel",
-        link: "https://t.me/hike_n_ride",
+        label: "Telegram Channel",
+        href: "https://t.me/hike_n_ride",
       },
       {
-        name: "Instagram",
-        link: "https://www.instagram.com/anton.sergeenkov/",
+        label: "Instagram",
+        href: "https://www.instagram.com/anton.sergeenkov/",
       },
     ],
   },
   {
     title: 'Fun project "Jedi Coffee"',
-    link: "https://www.instagram.com/jedi.coffee/",
-    img: coverJedicoffee,
+    href: "https://www.instagram.com/jedi.coffee/",
+    src: coverJedicoffee,
     description: "I'm just taking pictures of coffee cups",
     links: [
       {
-        name: "Instagram",
-        link: "https://www.instagram.com/jedi.coffee/",
+        label: "Instagram",
+        href: "https://www.instagram.com/jedi.coffee/",
       },
     ],
   },

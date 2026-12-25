@@ -15,8 +15,12 @@ import styles from "./SectionStarter.module.css"
 
 const SectionStarter: React.FC = () => {
   return (
-    <UiSection background="blue-white">
-      <UiSectionTitle eyebrow="Stack" title="All technologies I work with" />
+    <UiSection theme="blue-white">
+      <UiSectionTitle
+        order={1}
+        eyebrow="Stack"
+        title="All technologies I work with"
+      />
 
       <div className={styles.containerItems}>
         {LIST_TECHNOLOGIES_STACK.map((elementStack, elementIndex) => (

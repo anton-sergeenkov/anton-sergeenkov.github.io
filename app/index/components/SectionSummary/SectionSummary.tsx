@@ -7,9 +7,9 @@ import ui from "../../styles/ui.module.css"
 const SectionSummary: React.FC = () => {
   return (
     <section className={ui.section} id="summary">
-      <UiSection isSpacingY={false}>
+      <UiSection withPaddingY={false}>
         <UiSectionTitle eyebrow="Summary" title="Experience and approach" />
-        <UiListCards list={summary} />
+        <UiListCards data={summary} />
       </UiSection>
     </section>
   )

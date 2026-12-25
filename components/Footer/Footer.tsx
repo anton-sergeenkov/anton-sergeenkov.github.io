@@ -8,11 +8,7 @@ import styles from "./Footer.module.css"
 
 const Footer: React.FC = () => {
   return (
-    <UiSection
-      className={styles.wrapper}
-      theme="header-footer"
-      isSpacingY={false}
-    >
+    <UiSection className={styles.wrapper} withPaddingY={false}>
       <div className={styles.container}>
         <UiProfile
           img={avatar}
