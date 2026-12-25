@@ -1,6 +1,6 @@
 /* Фон с сиреневым пятном за фото — UiSection, theme="blue-white" */
 .wrapper {
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--color-gray-30);
 }
 
 .grid {
@@ -68,7 +68,7 @@ CONTENT
   font-weight: 300;
   line-height: 1.65;
   text-wrap: pretty;
-  color: var(--text-muted);
+  color: var(--color-gray-80);
   text-box: trim-both cap alphabetic;
 }
 
@@ -93,7 +93,7 @@ STATS
 на всю ширину экрана, цифры в ней — по ширине контента (UiSection)
 /***************************************************/
 .statsBand {
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--color-gray-30);
   background-image: var(--bg-gradient-blue-white);
 }
 
