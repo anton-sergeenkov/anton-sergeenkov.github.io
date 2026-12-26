@@ -1,12 +1,12 @@
 import { QrCode, Stack, User } from "@phosphor-icons/react/ssr"
-import type { IUiNavDropdownItem } from "sawyer-ui"
+import type { IUiNavDropdownItem, IUiNavMenuItem } from "sawyer-ui"
 
 import { LIST_CONTACTS } from "@/data/contacts"
 
 // Пути со слешем на конце, как адреса страниц (trailingSlash в next.config.js):
 // по совпадению с текущим адресом подсвечивается активный пункт меню.
 // leftSection видна только в мобильном меню «Menu»
-export const ROUTES: IUiNavDropdownItem[] = [
+export const ROUTES: IUiNavMenuItem[] = [
   {
     label: "Profile",
     href: "/",
