@@ -18,7 +18,7 @@ export const ROUTES: IUiNavMenuItem[] = [
     leftSection: <Stack />,
   },
   {
-    label: "QR",
+    label: "QR Codes",
     href: "/qr/",
     leftSection: <QrCode />,
   },

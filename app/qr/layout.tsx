@@ -1,6 +1,6 @@
 export const metadata = {
   title: "Anton Sergeenkov. Frontend Developer (React / Vue)",
-  description: "QR",
+  description: "QR Codes",
 }
 
 const RootLayout: React.FC<IRootLayout> = (props) => {
