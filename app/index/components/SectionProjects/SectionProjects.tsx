@@ -2,17 +2,9 @@ import { UiProjectCards, UiSection, UiSectionTitle } from "sawyer-ui"
 
 import { LIST_PROJECTS } from "./data/projects"
 
-import ui from "../../styles/ui.module.css"
-
 const SectionProjects: React.FC = () => {
   return (
-    <UiSection
-      component="section"
-      id="projects"
-      className={ui.section}
-      theme="blue-gray"
-      withPaddingY={false}
-    >
+    <UiSection component="section" id="projects" theme="blue-gray">
       <UiSectionTitle
         eyebrow="Projects"
         title="Things I build and run"
